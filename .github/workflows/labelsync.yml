@@ -17,7 +17,7 @@ jobs:
           sparse-checkout-cone-mode: false
           repository: 'sapphiredev/.github'
       - name: Run Label Sync
-        uses: crazy-max/ghaction-github-labeler@24d110aa46a59976b8a7f35518cb7f14f434c916 # v5
+        uses: crazy-max/ghaction-github-labeler@092cfbf23c7572d3b5d55be3d667ede3df412e52 # v7
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           yaml-file: .github/labels.yml
